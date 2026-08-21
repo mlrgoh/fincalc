@@ -6,7 +6,7 @@
         "github": {
             "type": "remote",
             "url": "https://api.githubcopilot.com/mcp/",
-            "enabled": true,
+            "enabled": false,
             "oauth": false,
             "header": {
                 "Authorization": "Bearer {env:GITHUB_PAT}"
