@@ -81,7 +81,7 @@ export default function Home() {
             </Button>
             <Button
               size="sm"
-              render={<Link href="/mortgage" />}
+              render={<Link href="/mortgage-repayments-calculator" />}
               nativeButton={false}
             >
               Mortgage calculator
@@ -109,7 +109,7 @@ export default function Home() {
           <div className="flex flex-col gap-3 sm:flex-row">
             <Button
               size="lg"
-              render={<Link href="/mortgage" />}
+              render={<Link href="/mortgage-repayments-calculator" />}
               nativeButton={false}
             >
               <Landmark data-icon="inline-start" />
@@ -118,7 +118,7 @@ export default function Home() {
             <Button
               size="lg"
               variant="outline"
-              render={<Link href="/compound-interest" />}
+              render={<Link href="/compound-interest-calculator" />}
               nativeButton={false}
             >
               <TrendingUp data-icon="inline-start" />
@@ -169,7 +169,7 @@ export default function Home() {
                 <CardFooter>
                   <Button
                     variant="outline"
-                    render={<Link href="/mortgage" />}
+                    render={<Link href="/mortgage-repayments-calculator" />}
                     nativeButton={false}
                     className="w-full"
                   >
@@ -203,7 +203,7 @@ export default function Home() {
                 <CardFooter>
                   <Button
                     variant="outline"
-                    render={<Link href="/compound-interest" />}
+                    render={<Link href="/compound-interest-calculator" />}
                     nativeButton={false}
                     className="w-full"
                   >
@@ -246,7 +246,7 @@ export default function Home() {
               <CardContent className="flex flex-col justify-center gap-3 pt-2 sm:flex-row">
                 <Button
                   size="lg"
-                  render={<Link href="/mortgage" />}
+                  render={<Link href="/mortgage-repayments-calculator" />}
                   nativeButton={false}
                 >
                   <Landmark data-icon="inline-start" />
@@ -255,7 +255,7 @@ export default function Home() {
                 <Button
                   size="lg"
                   variant="outline"
-                  render={<Link href="/compound-interest" />}
+                  render={<Link href="/compound-interest-calculator" />}
                   nativeButton={false}
                 >
                   <TrendingUp data-icon="inline-start" />
@@ -279,10 +279,16 @@ export default function Home() {
               </span>
             </div>
             <nav className="flex items-center gap-5 text-sm text-muted-foreground">
-              <Link href="/mortgage" className="hover:text-foreground">
+              <Link
+                href="/mortgage-repayments-calculator"
+                className="hover:text-foreground"
+              >
                 Mortgage
               </Link>
-              <Link href="/compound-interest" className="hover:text-foreground">
+              <Link
+                href="/compound-interest-calculator"
+                className="hover:text-foreground"
+              >
                 Compound interest
               </Link>
             </nav>
